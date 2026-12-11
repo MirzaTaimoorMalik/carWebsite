@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-obsidian: #08080A;
+  --color-charcoal: #121216;
+  --color-graphite: #1B1B22;
+  --color-slate-line: #272730;
+  --color-champagne: #C9A45C;
+  --color-champagne-light: #E2C785;
+  --color-champagne-dark: #9B7B3A;
+  --color-ivory: #F5F5F2;
+  --color-silver: #A3A3AD;
+}
+
+@layer base {
+  html {
+    background-color: #08080A;
+    color: #F5F5F2;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #08080A;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #272730;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C9A45C;
+  }
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #F5E6C4 0%, #C9A45C 48%, #9B7B3A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 0 1px rgba(201, 164, 92, 0.28), 0 20px 50px -20px rgba(201, 164, 92, 0.25);
+}
+
+.luxury-glass {
+  background: rgba(18, 18, 22, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
